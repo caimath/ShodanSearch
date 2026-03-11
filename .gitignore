@@ -3,3 +3,4 @@ venv/
 __pycache__/
 ip_list.txt
 githubShodanSearch*
+*.json
