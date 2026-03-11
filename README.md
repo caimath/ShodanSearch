@@ -38,4 +38,4 @@ pip install -r requirements.txt
 * Internet DB API: free
 * 100 credit each month
 * 1 query credit = 100 results
-* 1 scan credit = A IP -> Will use that kind of credit for this tool
+* 1 scan credit = 1 IP -> Will use that kind of credit for this tool
