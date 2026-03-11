@@ -6,6 +6,7 @@
 
 ## Installation
 
+* Linux
 ```bash
 python3 -m venv venv
 source venv/bin/activate
@@ -13,9 +14,17 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
+* Windows
+```bash
+```
+
 ## Requirements
 * Be at list membership shodan account (100 query by month)
 * Shodan API Key
+
+## On demand scanning
+* [Shodan API](https://help.shodan.io/the-basics/search-query-fundamentals)
+* [Shodan API Dev Github](https://github.com/achillean/shodan-python)
 
 ## Free Access
 * [Shodan internetdb](https://internetdb.shodan.io/) --> Will look about it later
@@ -23,4 +32,10 @@ pip install -r requirements.txt
 
 ## To do
 * [ ] Python test
-* [ ] Shodan tool with free Shodan internetdb API 
+* [ ] Shodan tool with free Shodan internetdb API
+
+## Shodan Credits Explain
+* Internet DB API: free
+* 100 credit each month
+* 1 query credit = 100 results
+* 1 scan credit = A IP -> Will use that kind of credit for this tool
