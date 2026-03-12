@@ -27,15 +27,15 @@ pip install -r requirements.txt
 * [Shodan API Dev Github](https://github.com/achillean/shodan-python)
 
 ## Free Access
-* [Shodan internetdb](https://internetdb.shodan.io/) --> Will look about it later
-* [internetdb API doc](https://internetdb.shodan.io/docs#/default/info__ip__get)
+* [Shodan internetdb](https://internetdb.shodan.io/)
+* [internetdb API doc](https://internetdb.shodan.io/docs)
 
 ## To do
 * [ ] Python test
-* [ ] Shodan tool with free Shodan internetdb API
+* [x] Shodan tool with free Shodan internetdb API: [Shodan InternetDB API](free/shodan_free.py)
 
 ## Shodan Credits Explain
 * Internet DB API: free
-* 100 credit each month
+* 100 query credit and 100 scan credit each month
 * 1 query credit = 100 results
 * 1 scan credit = 1 IP -> Will use that kind of credit for this tool
